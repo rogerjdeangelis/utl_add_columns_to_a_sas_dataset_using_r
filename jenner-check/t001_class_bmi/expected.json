@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T05:33:04Z",
+  "_captured_run_id": "r_5b1ec5b400b74ebda35cb704a58309fd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Library TEMP assigned path=./temp.",
+    "NOTE: Wrote temp.class (5 rows, 5 columns).",
+    "NOTE: Table temp.classBmi created.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

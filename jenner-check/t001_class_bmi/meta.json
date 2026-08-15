@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_class_bmi",
+  "source_file": "utl_add_columns_to_a_sas_dataset_using_r.sas",
+  "source_blob_sha": "33db53d5c24fdc5e56c571726cf529e1361be465",
+  "source_commit": "f71db2c879107c0f3579701b7f2afa6ba532c64c",
+  "notes": "Source script hands sashelp.class off to R (JDBC bridge + %utl_submit_r64) so dplyr::mutate/sqldf can add a computed BMI column. The R round trip can't execute on Jenner, so this bundle keeps the SAS side exactly as authored (options validvarname=upcase, libname temp, data temp.class from sashelp.class(obs=5), proc print with title 'BMI added') and performs the same column add natively via PROC SQL using the author's own formula (703 * WEIGHT / (HEIGHT * HEIGHT) as BMI), which is the literal sqldf() query from the source file. libname path rewritten from c:/temp to ./temp (relative); %utlfkil cleanup macro (used by the author to allow reruns, normally supplied by their personal macro library) reimplemented locally as a minimal filename/fexist/fdelete equivalent so the bundle is self-contained."
+}
